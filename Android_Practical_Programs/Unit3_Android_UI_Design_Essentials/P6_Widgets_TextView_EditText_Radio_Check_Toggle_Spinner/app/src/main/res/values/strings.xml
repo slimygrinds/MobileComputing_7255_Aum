@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Widgets Demo</string>
+    <string-array name="item_list">
+        <item>B.Pharm</item>
+        <item>D.Pharm</item>
+        <item>BCA</item>
+        <item>B.Tech</item>
+        <item>MBA</item>
+    </string-array>
+</resources>
